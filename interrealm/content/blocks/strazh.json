@@ -1,0 +1,81 @@
+{
+  "name": "Небовзвот",
+  "description": "Тяжёлая ПВО.",
+  "type": "ItemTurret",
+  "size": 3,
+  "health": 2800,
+  "reload": 1200,
+  "range": 960,
+  "inaccuracy": 2,
+  "shootSound": "katjusha",
+  "chargeSound": "phantom-charge",
+  "targetGround": false,
+  "targetAir": true,
+  "shootEffect": "shootBig",
+  "smokeEffect": "shootSmallSmoke",
+  "heatColor": "88aaff",
+  "maxAmmo": 40,
+  "ammoPerShot": 1,
+  "requirements": [
+    "copper/700",
+    "lead/500",
+    "graphite/500",
+    "silicon/550",
+    "titanium/450",
+    "thorium/300",
+    "plastanium/400",
+    "phase-fabric/300"
+  ],
+  "category": "turret",
+  "research": "cyclone",
+  "consumes": {
+    "coolant": {
+      "amount": 0.4
+    },
+    "power": 6
+  },
+  "shoot": {
+    "type": "ShootSpread",
+    "shots": 4,
+    "spread": 5
+  },
+  "ammoTypes": {
+    "blast-compound": {
+      "type": "MissileBulletType",
+      "damage": 200,
+      "splashDamage": 150,
+      "splashDamageRadius": 5,
+      "speed": 5.0,
+      "lifetime": 200,
+      "width": 16,
+      "height": 22,
+      "hitEffect": "blastExplosion",
+      "hitSound": "thunder_hit",
+      "trailEffect": "smokeCloud",
+      "trailInterval": 10,
+      "homingPower": 3.0,
+      "homingRange": 400,
+      "ammoMultiplier": 2
+    },
+    "surge-alloy": {
+      "type": "MissileBulletType",
+      "damage": 150,
+      "splashDamage": 120,
+      "splashDamageRadius": 4,
+      "speed": 5.5,
+      "lifetime": 190,
+      "width": 14,
+      "height": 20,
+      "hitEffect": "blastExplosion",
+      "hitSound": "thunder_hit",
+      "trailEffect": "smokeCloud",
+      "trailInterval": 8,
+      "lightning": 2,
+      "lightningDamage": 80,
+      "lightningLength": 5,
+      "homingPower": 3.5,
+      "homingRange": 450,
+      "ammoMultiplier": 2
+    }
+  }
+}

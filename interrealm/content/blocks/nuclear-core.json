@@ -1,0 +1,59 @@
+{
+  "name": "Центр",
+  "description": "Ядерный реактор 11x11. Вырабатывает 17к энергии/сек.\nОбязательное топливо: [cyan]фазовая ткань[] 20/сек.\nДополнительное топливо: [yellow]торий[] 10/сек (опционально).\nОхлаждение: [lightblue]криогенка[] 25/сек.\nЕсли охлаждения недостаточно — взрыв с Т5 эффектом в радиусе 100 блоков.\n[red]ВНИМАНИЕ: Без фазы реактор не запустится![]",
+  "type": "NuclearReactor",
+  "size": 11,
+  "health": 120000,
+  "hasPower": true,
+  "hasLiquids": true,
+  "hasItems": true,
+  "itemCapacity": 6000,
+  "liquidCapacity": 3500,
+  "outputsPower": true,
+  "powerProduction": 17000,
+  "fuelItem": "phase-fabric",
+  "consumes": {
+    "items": [
+      "phase-fabric/20",
+      "thorium/10"
+    ],
+    "liquid": {
+      "liquid": "cryofluid",
+      "amount": 0.4167
+    }
+  },
+  "itemDuration": 600,
+  "heating": 0.5,
+  "coolantPower": 0.01,
+  "smokeThreshold": 0.1,
+  "flashThreshold": 0.2,
+  "explosionRadius": 10,
+  "explosionDamage": 1,
+  "explodeSound": "nuclear-blast",
+  "requirements": [
+    "lead/30000",
+    "graphite/18000",
+    "silicon/15000",
+    "thorium/12000",
+    "plastanium/10000",
+    "phase-fabric/8000",
+    "surge-alloy/5000"
+  ],
+  "category": "power",
+  "research": "thorium-reactor",
+  "destroyBullet": {
+    "type": "BasicBulletType",
+    "damage": 0,
+    "speed": 0,
+    "lifetime": 1,
+    "splashDamage": 500000,
+    "splashDamageRadius": 800,
+    "hitEffect": "dynamicExplosion",
+    "despawnEffect": "dynamicExplosion",
+    "collidesGround": false,
+    "collidesAir": false,
+    "collidesTiles": false
+  },
+  "topRegion": "none",
+  "lightsRegion": "none"
+}

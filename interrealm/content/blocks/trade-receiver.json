@@ -1,0 +1,22 @@
+{
+  "type": "StorageBlock",
+  "name": "Торговый терминал (получение)",
+  "description": "Принимает ресурсы от других команд",
+  "size": 4,
+  "health": 1280,
+  "hasItems": true,
+  "itemCapacity": 1000,
+  "solid": true,
+  "update": true,
+  "configurable": true,
+  "consumes": {
+    "power": 0.5
+  },
+  "requirements": [
+    { "item": "copper", "amount": 400 },
+    { "item": "lead", "amount": 350 },
+    { "item": "silicon", "amount": 200 }
+  ],
+  "category": "effect",
+  "research": "mass-driver"
+}

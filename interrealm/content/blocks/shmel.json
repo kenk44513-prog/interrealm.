@@ -1,0 +1,68 @@
+{
+  "name": "Шквал",
+  "description": "Скорострельная ПВО.",
+  "type": "ItemTurret",
+  "size": 2,
+  "health": 800,
+  "reload": 4,
+  "range": 280,
+  "inaccuracy": 4,
+  "shootSound": "shmel-fire",
+  "targetGround": false,
+  "targetAir": true,
+  "shootEffect": "shootSmall",
+  "smokeEffect": "shootSmallSmoke",
+  "heatColor": "ffaa00",
+  "maxAmmo": 100,
+  "ammoPerShot": 1,
+  "requirements": [
+    "copper/300",
+    "lead/100",
+    "metaglass/100",
+    "graphite/20",
+    "silicon/80"
+  ],
+  "category": "turret",
+  "research": "scatter",
+  "consumes": {
+    "coolant": {
+      "amount": 0.2
+    }
+  },
+  "ammoTypes": {
+    "copper": {
+      "type": "BasicBulletType",
+      "damage": 6,
+      "speed": 8.0,
+      "lifetime": 35,
+      "width": 10,
+      "height": 12,
+      "hitEffect": "hitBulletSmall",
+      "hitSound": "shmel-hit",
+      "frontColor": "ffaa66",
+      "backColor": "aa5533",
+      "trailEffect": "smokeCloud",
+      "trailInterval": 12,
+      "trailChance": 0.2,
+      "ammoMultiplier": 4
+    },
+    "titanium": {
+      "type": "BasicBulletType",
+      "damage": 9,
+      "speed": 9.0,
+      "lifetime": 32,
+      "width": 11,
+      "height": 13,
+      "hitEffect": "hitBulletSmall",
+      "hitSound": "shmel-hit",
+      "frontColor": "aaccff",
+      "backColor": "335588",
+      "trailEffect": "smokeCloud",
+      "trailInterval": 12,
+      "trailChance": 0.2,
+      "pierce": true,
+      "pierceDamageFactor": 0.5,
+      "ammoMultiplier": 3
+    }
+  }
+}

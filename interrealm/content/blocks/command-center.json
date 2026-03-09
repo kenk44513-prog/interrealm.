@@ -1,0 +1,25 @@
+{
+  "type": "GenericCrafter",
+  "name": "Командный центр",
+  "description": "Управление дипломатией: отправляйте приглашения в союз, принимайте их, просматривайте текущие альянсы и глобальную карту союзов. Требует энергию для работы.",
+  "size": 3,
+  "health": 1080,
+  "hasItems": false,
+  "itemCapacity": 0,
+  "craftTime": 10,
+  "update": true,
+  "solid": true,
+  "configurable": true,
+  "consumes": {
+    "power": 3.0
+  },
+  "requirements": [
+    { "item": "copper", "amount": 400 },
+    { "item": "lead", "amount": 350 },
+    { "item": "silicon", "amount": 250 },
+    { "item": "titanium", "amount": 200 },
+    { "item": "thorium", "amount": 150 }
+  ],
+  "category": "units",
+  "research": "interrealm-trade-sender"
+}

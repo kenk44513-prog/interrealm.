@@ -1,0 +1,76 @@
+{
+  "name": "Фантом",
+  "description": "Реактивная система залпового огня.",
+  "type": "ItemTurret",
+  "size": 3,
+  "health": 1600,
+  "reload": 300,
+  "range": 600,
+  "inaccuracy": 2,
+  "shootSound": "katjusha",
+  "chargeSound": "phantom-charge",
+  "targetGround": true,
+  "targetAir": true,
+  "shootEffect": "shootBig",
+  "smokeEffect": "shootSmallSmoke",
+  "heatColor": "aa88ff",
+  "maxAmmo": 60,
+  "ammoPerShot": 1,
+  "requirements": [
+    "copper/500",
+    "lead/500",
+    "graphite/400",
+    "silicon/300",
+    "titanium/300",
+    "plastanium/100"
+  ],
+  "category": "turret",
+  "research": "ripple",
+  "consumes": {
+    "coolant": {
+      "amount": 0.3
+    }
+  },
+  "shoot": {
+    "type": "ShootAlternate",
+    "shots": 12,
+    "shotDelay": 42,
+    "barrels": 4,
+    "spread": 0
+  },
+  "ammoTypes": {
+    "blast-compound": {
+      "type": "MissileBulletType",
+      "damage": 120,
+      "splashDamage": 150,
+      "splashDamageRadius": 4,
+      "speed": 3.5,
+      "lifetime": 200,
+      "width": 14,
+      "height": 18,
+      "hitEffect": "blastExplosion",
+      "hitSound": "thunder_hit",
+      "trailEffect": "smokeCloud",
+      "trailInterval": 8,
+      "ammoMultiplier": 2
+    },
+    "pyratite": {
+      "type": "MissileBulletType",
+      "damage": 80,
+      "splashDamage": 180,
+      "splashDamageRadius": 5,
+      "speed": 3.2,
+      "lifetime": 220,
+      "width": 16,
+      "height": 20,
+      "hitEffect": "massiveExplosion",
+      "hitSound": "thunder_hit",
+      "makeFire": true,
+      "incendAmount": 30,
+      "incendSpread": 12,
+      "trailEffect": "smokeCloud",
+      "trailInterval": 8,
+      "ammoMultiplier": 2
+    }
+  }
+}

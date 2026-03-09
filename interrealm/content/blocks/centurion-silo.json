@@ -1,0 +1,45 @@
+{
+  "name": "Шахта Центуриона",
+  "description": "Пусковая установка баллистических ракет. Цена: 70 почек. Перезарядка: 5 минут.",
+  "type": "ItemTurret",
+  "size": 5,
+  "health": 70000,
+  "hasPower": true,
+  "hasItems": true,
+  "targetGround": true,
+  "targetAir": false,
+  "reload": 18000,
+  "range": 3200,
+  "inaccuracy": 0,
+  "shootSound": "centurion-launch",
+  "requirements": [
+    "copper/17500",
+    "lead/14000",
+    "graphite/10500",
+    "silicon/8750",
+    "titanium/7000",
+    "thorium/5250",
+    "plastanium/3500",
+    "phase-fabric/2800",
+    "surge-alloy/2100"
+  ],
+  "category": "turret",
+  "research": "necropolis",
+  "consumes": {
+    "power": 30
+  },
+  "maxAmmo": 5,
+  "ammoPerShot": 1,
+  "ammoTypes": {
+    "thorium": {
+      "type": "BasicBulletType",
+      "damage": 1,
+      "speed": 1,
+      "lifetime": 1,
+      "hitEffect": "none",
+      "despawnEffect": "none",
+      "spawnUnit": "interrealm-centurion-missile",
+      "spawnUnitCount": 1
+    }
+  }
+}

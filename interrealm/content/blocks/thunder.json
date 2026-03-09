@@ -1,0 +1,76 @@
+{
+  "name": "Каскад",
+  "description": "Тяжёлая артиллерия",
+  "type": "ItemTurret",
+  "size": 2,
+  "health": 800,
+  "reload": 600,
+  "range": 400,
+  "inaccuracy": 8,
+  "shootSound": "artillery",
+  "targetGround": true,
+  "targetAir": false,
+  "shootEffect": "shootBig",
+  "smokeEffect": "shootSmallSmoke",
+  "heatColor": "ff5500",
+  "maxAmmo": 30,
+  "ammoPerShot": 1,
+  "requirements": [
+    "copper/200",
+    "lead/200",
+    "metaglass/150",
+    "graphite/150",
+    "silicon/150"
+  ],
+  "category": "turret",
+  "research": "ripple",
+  "consumes": {
+    "coolant": {
+      "amount": 0.3
+    }
+  },
+  "ammoTypes": {
+    "silicon": {
+      "type": "BasicBulletType",
+      "damage": 160,
+      "splashDamage": 100,
+      "splashDamageRadius": 4,
+      "speed": 4.0,
+      "lifetime": 120,
+      "width": 12,
+      "height": 15,
+      "hitEffect": "blastExplosion",
+      "hitSound": "thunder_hit",
+      "ammoMultiplier": 2
+    },
+    "pyratite": {
+      "type": "BasicBulletType",
+      "damage": 120,
+      "splashDamage": 140,
+      "splashDamageRadius": 5,
+      "speed": 3.8,
+      "lifetime": 130,
+      "width": 14,
+      "height": 18,
+      "hitEffect": "massiveExplosion",
+      "hitSound": "thunder_hit",
+      "makeFire": true,
+      "incendAmount": 15,
+      "incendSpread": 8,
+      "ammoMultiplier": 2
+    },
+    "blast-compound": {
+      "type": "BasicBulletType",
+      "damage": 200,
+      "splashDamage": 240,
+      "splashDamageRadius": 6,
+      "speed": 4.2,
+      "lifetime": 125,
+      "width": 16,
+      "height": 20,
+      "hitEffect": "blastExplosion",
+      "hitSound": "thunder_hit",
+      "ammoMultiplier": 2
+    }
+  }
+}
